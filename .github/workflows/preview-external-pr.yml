@@ -67,7 +67,7 @@ jobs:
       group: preview-external-deploy-${{ github.event.pull_request.number }}
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           # Server-side merge ref maintained by GitHub; never take a clone URL
           # from the PR payload.
@@ -210,7 +210,7 @@ jobs:
       - name: Checkout external PR merge ref
         # Safe: server-side ref, never a fork-provided clone URL.
         if: steps.resolve.outputs.is-fork == 'true'
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7.0.1
         with:
           ref: refs/pull/${{ github.event.issue.number }}/merge
           # This job runs only after a maintainer approved this exact head SHA.
