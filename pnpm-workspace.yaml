@@ -26,3 +26,4 @@ minimumReleaseAgeExclude:
   - '@typescript-eslint/visitor-keys@8.67.0'
   - typescript-eslint@8.67.0
   - '@iconify-json/lucide@1.2.149'
+  - reka-ui@2.13.0

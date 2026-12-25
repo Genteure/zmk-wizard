@@ -38,7 +38,7 @@
     v-model:row-selection="selection.rowSelection"
     sticky
     :virtualize="{ estimateSize: 41, overscan: 5 }"
-    :get-row-id="key => key.id"
+    :get-row-id="(key: Key) => key.id"
     :columns="columns"
     :data="keyboard.layout"
     :ui="{ td: 'px-2 py-1', th: 'p-2 text-center' }"
@@ -48,7 +48,7 @@
       <UCheckbox
         :model-value="table.getIsSomePageRowsSelected() ? 'indeterminate' : table.getIsAllPageRowsSelected()"
         :aria-label="$t('table-select-all')"
-        @update:model-value="value => table.toggleAllPageRowsSelected(!!value)"
+        @update:model-value="(value: boolean | 'indeterminate') => table.toggleAllPageRowsSelected(!!value)"
       />
     </template>
 
@@ -56,7 +56,7 @@
       <UCheckbox
         :model-value="row.getIsSelected()"
         :aria-label="$t('table-select-key', { index: row.index })"
-        @update:model-value="value => row.toggleSelected(!!value)"
+        @update:model-value="(value: boolean | 'indeterminate') => row.toggleSelected(!!value)"
       />
     </template>
 

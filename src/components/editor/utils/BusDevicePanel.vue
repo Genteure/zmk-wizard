@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { DropdownMenuItem } from '@nuxt/ui';
+import type { DropdownMenuItem, SelectValue } from '@nuxt/ui';
 import { useFluent } from 'fluent-vue';
 import { computed } from 'vue';
 import { useKeyboardStore } from '~/components/stores';
@@ -385,7 +385,7 @@ function statusBadgeColor(status: BusStatus) {
                           :items="(propMeta.options ?? []).map(o => ({ label: String(o), value: o as number }))"
                           size="sm"
                           class="w-full"
-                          @update:model-value="(v) => onDevicePropChange(busStatus.name, device.id, propKey, Number(v))"
+                          @update:model-value="(v: SelectValue) => onDevicePropChange(busStatus.name, device.id, propKey, Number(v))"
                         />
                       </UFormField>
 
@@ -399,7 +399,7 @@ function statusBadgeColor(status: BusStatus) {
                           :items="Array.from(propMeta.options ?? []).map(o => ({ label: String(o), value: o as string }))"
                           size="sm"
                           class="w-full"
-                          @update:model-value="(v) => onDevicePropChange(busStatus.name, device.id, propKey, String(v))"
+                          @update:model-value="(v: SelectValue) => onDevicePropChange(busStatus.name, device.id, propKey, String(v))"
                         />
                       </UFormField>
                       <UFormField
