@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: pnpm/setup@v2.1.0
+      - uses: pnpm/setup@v3.2.0
         with:
           cache: true
           install: false

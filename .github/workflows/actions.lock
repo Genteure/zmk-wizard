@@ -8,23 +8,23 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
         - 'actions/upload-artifact@v7.0.2'
-        - 'pnpm/setup@v2.1.0'
+        - 'pnpm/setup@v3.2.0'
     '.github/workflows/copilot-setup-steps.yml':
         - 'actions/checkout@v7.0.1'
-        - 'pnpm/setup@v2.1.0'
+        - 'pnpm/setup@v3.2.0'
     '.github/workflows/deploy.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
         - 'cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0'
-        - 'pnpm/setup@703c52620218391530e48b9e8870d5c0082e1b9b'
+        - 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
     '.github/workflows/preview-external-pr.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
         - 'cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0'
-        - 'pnpm/setup@703c52620218391530e48b9e8870d5c0082e1b9b'
+        - 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
-        - 'pnpm/setup@v2.1.0'
+        - 'pnpm/setup@v3.2.0'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
@@ -56,13 +56,13 @@ dependencies:
         commit: 'sha1-953926a2e2182532811c01a25e53647d93bf07c0'
         owner_id: 314135
         repo_id: 213471363
-    'pnpm/setup@703c52620218391530e48b9e8870d5c0082e1b9b':
-        ref: 'v2.1.0'
-        commit: 'sha1-703c52620218391530e48b9e8870d5c0082e1b9b'
+    'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1':
+        ref: 'v3.2.0'
+        commit: 'sha1-731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
         owner_id: 21320719
         repo_id: 1235693694
-    'pnpm/setup@v2.1.0':
-        ref: 'v2.1.0'
-        commit: 'sha1-703c52620218391530e48b9e8870d5c0082e1b9b'
+    'pnpm/setup@v3.2.0':
+        ref: 'v3.2.0'
+        commit: 'sha1-731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
         owner_id: 21320719
         repo_id: 1235693694
