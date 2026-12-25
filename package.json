@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/cloudflare": "14.4.11",
+    "@astrojs/cloudflare": "15.0.0",
     "@astrojs/starlight": "0.43.4",
     "@astrojs/vue": "7.1.7",
     "@nuxt/eslint-config": "1.17.0",
