@@ -53,7 +53,7 @@
     "typescript": "6.0.3",
     "unplugin-fluent-vue": "1.4.1",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.4",
+    "vue-tsc": "3.4.5",
     "wrangler": "4.177.0",
     "yaml": "2.9.1"
   },
