@@ -43,7 +43,7 @@
     "@nuxt/eslint-config": "1.17.0",
     "@tailwindcss/vite": "4.3.5",
     "@types/node": "26.6.12",
-    "astro": "7.5.3",
+    "astro": "7.5.5",
     "eslint": "10.17.0",
     "eslint-plugin-astro": "3.2.3",
     "jiti": "2.7.0",
